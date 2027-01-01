@@ -17,7 +17,7 @@
 		"start": "bun build/index.js"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.66.0",
+		"@playwright/test": "^1.66.1",
 		"@sveltejs/adapter-bun": "^1.0.4",
 		"@sveltejs/kit": "^3.7.0",
 		"@sveltejs/vite-plugin-svelte": "^7.4.0",
