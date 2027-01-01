@@ -27,7 +27,7 @@
 		"@types/node": "^26.6.12",
 		"@typescript/native": "npm:typescript@^7.0.2",
 		"oxfmt": "^0.84.0",
-		"oxlint": "^1.98.0",
+		"oxlint": "^1.100.0",
 		"svelte": "^5.63.0",
 		"svelte-check": "^4.8.2",
 		"tailwindcss": "^4.3.5",
